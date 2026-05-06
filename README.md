@@ -39,4 +39,6 @@ The analysis reveals that while demand for the service is strong, operational in
 # 📁 Files in Repo
 - README.md
 - Js Transport Dashboards (Overview, Demand and Cancellation)
+
+  Read Full Analysis on Medium: https://medium.com/p/627f277433b7?postPublishedType=initial
   
