@@ -40,5 +40,5 @@ The analysis reveals that while demand for the service is strong, operational in
 - README.md
 - Js Transport Dashboards (Overview, Demand and Cancellation)
 
-  Read Full Analysis on Medium: https://medium.com/p/627f277433b7?postPublishedType=initial
+  Read Full Analysis on Medium: https://medium.com/@omowunmikhadijat011/demand-vs-efficiency-uncovering-gaps-in-a-ride-booking-system-using-excel-627f277433b7
   
